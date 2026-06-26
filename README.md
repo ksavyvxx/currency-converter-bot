@@ -1,6 +1,7 @@
 # Currency Converter Telegram Bot
 
 Telegram-бот для конвертации валют в реальном времени. Бот поддерживает русский и английский языки и работает с актуальными курсами валют через ExchangeRate-API.
+![Uploading image.png…]()
 
 ## Поддерживаемые валюты
 USD, EUR, RUB, KZT, CNY, AED, AUD, JPY, CAD.Также с помощью команды /convert можно написать и другие валюты
